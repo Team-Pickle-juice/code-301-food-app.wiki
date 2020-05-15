@@ -74,35 +74,85 @@ Create profile results in the database to allow users to add, update and delete 
 	- profiles
 
 ## 5/13/2020
-
 ### Project Manager
 - Bhagirath Bhatt
-
-The goal for today was to fix the user profile bug and get it to render
-For MVP – we aim to get a deployed working app. To do a search and and get results. 
-
-### Brandon and Chuck – pair programming working on the.
-#### Render profile
-* After registering a new user, the login button is not checking through database, verifying the user has been added and displaying all the users on a profiles page.
-* Check the if statement for inside the login function on server.js.
-* Check routes inside server.js.
-* check routes inside index.ejs
-* Call appropriate help if 15 minutes has passed
+##### Tasks to complete
+* First priority 
+     - Fix the user profile bug and get it to render. - Get John.
+* Goal - today 
+     - For MVP – we aim to get a deployed working app.
+#### Brandon and Chuck – pair programming working on the.
+* Render profile
+     - after registering a new user, the login button is not checking through database, verifying the user has been added and displaying all the users on a profiles page.
+     - Check the if statement for inside the login function on server.js.
+     - check routes inside server.js.
+     - check routes inside index.ejs
+     - call appropriate help if 15 minutes has passed
 * Create Form
 * Create a CSS folder
-* Add displayed image to index.ejs in mobile view per mobile wireframe diagram.
-
-### Adam and Richard – pair programming working on API keys.
-
+     - add displayed image to index.ejs in mobile view per mobile wireframe diagram.
+#### Adam and Richard – pair programming working on API keys.
 * To be able to search recipes that gives calorie count
-* Create ejs page for searching recipes
-* Add form wit GET to search through the API spoonacular
-* Worked on search recipes profile
+     - Create ejs page for searching recipes
+     - Add form wit GET to search through the API spoonacular
+     - Worked on search recipes profile
+#### Today's Challenges
+* An accidental merge of master to DEVbranch 
+* Consequently created other issues leading to lost time, espacially for Brendon and Chuck
+#### Wins!
+* Successfully resolved the issues anf moved ahead.
+* Achieved MVP!!!
 
-#### Issues
-* Took a lot of time on correcting user profile feature.
-* An accidental merge to the master cased a delay.
+## 5/14/2020
 
-#### Wins 
-* Resolved issues and we were able to move forward.
-* 
+### Project Manager
+Adam
+
+### Frontend Team
+Rich and Chuck
+
+### Backend Team
+Brendon and Bhagirath
+
+### Tasks Completed
+
+#### Backend
+- updated schema.sql to include meal_plan table with:
+    request.body.username,
+    request.body.recipe_id,
+    request.body.img_url,
+    request.body.ingredients,
+    request.body.instructions,
+    request.body.price
+- expanded Recipe constructor to include image and recipe_id
+- created '/add-recipe' route
+- created addRecipe function to insert recipe into meal_plan table
+- created '/saved-meals' route
+- created savedMealsHandler to return saved meals
+
+#### Frontend
+- updated search-results.ejs page to display images
+- updated search-results.ejs page to include "View Recipe Information" button
+- created mustache templating for ingredients, cooking instructions, and price information
+- added jQuery event handler on "View Recipe Information" button
+- created recipeInformation callback function that uses $.ajax to make an API call on selected recipe that returns price information
+- created renderRecipeInfo function to render mustache template with price information
+
+### Tasks to Do Tomorrow
+
+#### Backend
+- update savedMealsHandler to only return recipes based on username
+- update registerUser function to handle multiple allergies, and the possibility of no allergies
+- update queryStringParams in the recipeSearch function so that the api call returns recipes that do not include allergies in the user’s profile
+
+
+#### Frontend
+- fix partials, make sure ejs pages include the partials
+- partials: js -> scripts
+- add "Add to My Meal Plan" button to search-results.ejs page
+- update search-results.ejs so that "Add to My Meal Plan" button sends username and recipe_id to backend
+- expand renderRecipeInfo function to return more ingredients and instructions
+- add logic for recipes that have a link for instructions
+- create saved-meals.ejs that displays user's saved recipes
+- add jQuery on register.ejs to allow for multiple allergies
+
