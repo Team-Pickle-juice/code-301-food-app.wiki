@@ -190,8 +190,8 @@ Brendon and Bhagirath
 Chuck
 
 ##Tasks for the Day 
-- server.js / registerUser 
-   - Fix JOIN issue to to render recipes for users that only have 1 allergy | Adam/Brendon
+- server.js / registerUser | **Adam/Brendon**
+   - Fix JOIN issue to to render recipes for users that only have 1 allergy 
 - app.js / renderRecipeInfo 
    - Include 'Servings' to the additional information for each recipe (Make sure to add this in the header to be rendered using Mustache" | Bhagirath/Richard
 
@@ -212,5 +212,5 @@ Chuck
          - Add an 'Update Meal' button - User can update ingredients, instructions, recipe name, etc.
          - Add a 'Delete Meal' button - Will delete selected Meal from meal_plan table
 
-- search-results.ejs
-   - Add 'Hide' functionality for additional information displayed per recipe. 
+- search-results.ejs 
+   - Add 'Hide' functionality for additional information displayed per recipe. | Brendon/Bhagirath
