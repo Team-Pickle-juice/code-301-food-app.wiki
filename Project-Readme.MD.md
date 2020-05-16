@@ -156,3 +156,30 @@ Brendon and Bhagirath
 - create saved-meals.ejs that displays user's saved recipes
 - add jQuery on register.ejs to allow for multiple allergies
 
+## 5/15/2020
+
+### Project Manager
+Adam
+
+### Frontend Team
+Rich and Chuck
+
+### Backend Team
+Brendon and Bhagirath
+
+### Tasks Completed
+
+#### Backend
+- updated registerUser function to include allergy choices in user profile
+- updated recipeSearch function to exclude allergies saved in profile
+
+#### Frontend
+- updated register.ejs to include 4 allergy choices with the ability to expand this list
+- updated partials and 'include' sections on ejs pages
+- progress on mustache (ran out of api requests)
+
+### Tasks to Do Tomorrow
+- complete mustache templating for "View Recipe Information" button
+- expand profile.ejs to display user's saved recipes for 1 day
+- CRUD for saved recipes
+- add basic css styling
